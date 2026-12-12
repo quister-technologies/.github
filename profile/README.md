@@ -1,14 +1,13 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/quister-technologies/Quister-Technologies/main/public/assets/logo/quister-github-org-logo.png" alt="QUISTER TECHNOLOGIES Emblem" width="110" />
+<img src="https://raw.githubusercontent.com/quister-technologies/.github/main/profile/quister-logo.png" alt="QUISTER TECHNOLOGIES Emblem" width="110" />
 
 # QUISTER TECHNOLOGIES
 
 **Independent Digital Engineering Studio**  
 *Precision in engineering. Purpose in design.*
 
-[![Website](https://img.shields.io/badge/Website-quistertech.com-09090E?style=flat-square&labelColor=C9A466)](https://quistertech.com)
-[![Contact](https://img.shields.io/badge/Contact-hello%40quistertech.com-09090E?style=flat-square&labelColor=C9A466)](mailto:hello@quistertech.com)
+[![Contact](https://img.shields.io/badge/Contact-mauryaabhay518%40outlook.com-09090E?style=flat-square&labelColor=C9A466)](mailto:mauryaabhay518@outlook.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-09090E?style=flat-square&labelColor=C9A466)](https://www.linkedin.com/in/abhay-kushwaha-a2a1b21b3/)
 
 </div>
@@ -58,6 +57,5 @@ Every engagement follows our structured five-stage engineering lifecycle:
 
 ### 05 // CONNECT
 
-- **Website:** [quistertech.com](https://quistertech.com)
-- **Project Inquiries:** [hello@quistertech.com](mailto:hello@quistertech.com)
+- **Project Inquiries:** [mauryaabhay518@outlook.com](mailto:mauryaabhay518@outlook.com)
 - **Organization Boards:** [Development Board & Product Roadmap](https://github.com/orgs/quister-technologies/projects)
