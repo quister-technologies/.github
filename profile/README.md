@@ -9,7 +9,7 @@
 
 [![Website](https://img.shields.io/badge/Website-quister.in-09090E?style=flat-square&labelColor=C9A466)](https://quister.in)
 [![Contact](https://img.shields.io/badge/Contact-hello%40quister.in-09090E?style=flat-square&labelColor=C9A466)](mailto:hello@quister.in)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-09090E?style=flat-square&labelColor=C9A466)](https://www.linkedin.com/in/abhay-kushwaha-a2a1b21b3/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-09090E?style=flat-square&labelColor=C9A466)](https://www.linkedin.com/company/quister-technologies)
 
 </div>
 
